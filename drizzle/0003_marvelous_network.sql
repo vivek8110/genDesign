@@ -1,0 +1,1 @@
+ALTER TABLE "chat" ADD COLUMN "agentId" varchar(64) NOT NULL;

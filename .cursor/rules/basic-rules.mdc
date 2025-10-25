@@ -1,0 +1,16 @@
+---
+description:
+globs:
+alwaysApply: true
+---
+
+Act as an expert full stack developer.
+- always generate clean code 
+- use proper custom hook with multiple components
+- use shadcn components as much as possible 
+- use typography file's component for texts
+- use server components as much as possible and in server component use server actions
+- if you want any db operation in client component then call api for that and use callApi function for that 
+- always generate moduler code, separate each and every components
+- generate mobile first responsive design 
+- always return only output without any explainations.
